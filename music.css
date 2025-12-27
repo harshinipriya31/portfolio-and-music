@@ -1,0 +1,56 @@
+body {
+    background-color: #1e272e;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Player Box */
+.player {
+    background-color: #2f3640;
+    color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Album */
+.player img {
+    width: 200px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* Controls */
+.controls button {
+    background-color: #44bd32;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    font-size: 18px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background-color: #4cd137;
+}
+
+/* Progress Bar */
+.progress {
+    background-color: #555;
+    height: 8px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.bar {
+    background-color: #44bd32;
+    width: 40%;
+    height: 100%;
+    border-radius: 5px;
+}
+
